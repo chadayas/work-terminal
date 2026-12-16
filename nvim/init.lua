@@ -9,13 +9,11 @@ vim.o.guifont = "JetBrains Mono:h12:b"  -- h14 = 14pt
 vim.opt.termguicolors = true
 
 
-vim.g.netrw_liststyle = 3
-vim.g.netrw_banner = 0
-vim.keymap.set("n", "<Space>e", "<cmd>Lexplore 30<CR>", { desc = "Toggle file tree" })
+vim.o.signcolumn = 'yes'
+vim.cmd.colorscheme("graphite")
 
 require('config.vimtex')
 require('config.lazy')
-vim.cmd.colorscheme("graphite")
 
 -- Insert-mode abbreviation for LaTeX expected value
 vim.cmd([[iabbrev \E \mathbb{E}]])

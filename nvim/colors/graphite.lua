@@ -30,6 +30,11 @@ local groups = {
   Operator = { fg = '#bcbcbc' },
   Delimiter = { fg = '#bcbcbc' },
   Error = { fg = '#df9696', bold = true },
+  NeoTreeGitModified = { fg = '#afc8df' },
+  NeoTreeGitUntracked = { fg = '#d8bd91' },
+  GitSignsAdd = { fg = '#b9ccb2' },
+  GitSignsChange = { fg = '#afc8df' },
+  GitSignsDelete = { fg = '#df9696' },
 }
 for name, style in pairs(groups) do
   vim.api.nvim_set_hl(0, name, style)
